@@ -5,6 +5,10 @@
   "description": "Your picks, your group and your LED scoreboard, run from your AI.",
   "version": "1.0.0",
   "websiteUrl": "https://app.bragwire.com/connect-ai.html",
+  "repository": {
+    "url": "https://github.com/js9467/bragwire-mcp",
+    "source": "github"
+  },
   "icons": [
     {
       "src": "https://app.bragwire.com/images/icon-512.png",
